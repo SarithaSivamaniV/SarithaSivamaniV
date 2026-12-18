@@ -1,6 +1,7 @@
+
  <!-- INTRO BANNER -->
 <p align="center">
-  <img width="1536" height="732" alt="ChatGPT Image Dec 23, 2025, 07_06_55 PM" src="https://github.com/user-attachments/assets/5a25f39a-13de-4255-8fe9-dd59f95509bb" />
+<img width="2172" height="724" alt="python-fullstack-banner png" src="https://github.com/user-attachments/assets/6b3c2902-20ca-470a-943a-7448081d8ea1" />
 </p>
 
 

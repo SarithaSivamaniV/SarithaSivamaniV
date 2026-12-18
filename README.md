@@ -1,190 +1,200 @@
-&#x20;\<!-- ================= PROFILE BANNER ================= -->
+<!-- ================= PROFILE BANNER ================= -->
 
-\<p align="center">
-&#x20; \<img src="./python-fullstack-banner.png"
-&#x20;      width="100%"
-&#x20;      alt="Saritha Sivamani - Python Full Stack Developer"/>
-\</p>
+<p align="center">   
+  <img width="2172" height="724" alt="python-fullstack-banner png" src="https://github.com/user-attachments/assets/aaef3b27-1455-4478-b304-69afc455b9c5"   width="100%"        alt="Saritha Sivamani - Python Full Stack Developer" />
 
-\<h1 align="center">Hi 👋, I'm Saritha Sivamani\</h1>
+</p>
 
-\<h3 align="center">🐍 Python Full Stack Developer\</h3>
 
-\<p align="center">
-&#x20; \<a href="[https://portfolio-w71p.onrender.com/](https://portfolio-w71p.onrender.com/)">🌐 Portfolio\</a>
-&#x20; \&nbsp; • \&nbsp;
-&#x20; \<a href="[https://www.linkedin.com/in/saritha-sivamani-a24890286/](https://www.linkedin.com/in/saritha-sivamani-a24890286/)">LinkedIn\</a>
-&#x20; \&nbsp; • \&nbsp;
-&#x20; \<a href="mailto\:saritha120305\@gmail.com">Email\</a>
-\</p>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Python+Developer;Django+Backend+Developer;Full+Stack+Web+Developer;Building+Modern+Web+Applications](https://readme-typing-svg.demolab.com/?font=Fira+Code\&size=18\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Python+Developer;Django+Backend+Developer;Full+Stack+Web+Developer;Building+Modern+Web+Applications)" alt="Typing SVG"/>
-\</p>
+<p align="center">   <a href="https://portfolio-w71p.onrender.com/">🌐 Portfolio</a>   &nbsp; | &nbsp;   <a href="https://www.linkedin.com/in/saritha-sivamani-a24890286/">LinkedIn</a>   &nbsp; | &nbsp;   <a href="mailto:saritha120305@gmail.com">Email</a> </p>
 
----
+<p align="center">   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Python+Developer;Django+Backend+Developer;Full+Stack+Web+Developer;Building+Modern+Web+Applications" alt="Typing SVG"/> </p>
 
-## 👩‍💻 About Me
+👩‍💻 About Me
 
-I'm a developer passionate about building modern, responsive and user-friendly web applications.
+I'm a passionate developer interested in creating modern, responsive and user-friendly web applications.
 
-- 🐍 Focused on **Python and Django Development**.
-- 🌐 Interested in **Full Stack and Frontend Development**.
-- 💻 Working with HTML, CSS, JavaScript and React.
-- 🗄️ Familiar with relational databases and database integration.
-- 🚀 Always exploring new technologies and improving my development skills.
+🐍 Focused on Python and Django development.
 
----
+🌐 Interested in full-stack and frontend development.
 
-## 🛠️ Technical Skills
+💻 Working with HTML, CSS, JavaScript and React.
 
-\<h3>🐍 Backend Development\</h3>
+🗄️ Familiar with MySQL, PostgreSQL and SQLite.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,django](https://skillicons.dev/icons?i=python,django)" alt="Python Django"/>
-\</p>
+🚀 Continuously learning and improving my development skills.
 
-\<h3>🎨 Frontend Development\</h3>
+🛠️ Technical Skills
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" alt="Frontend skills"/>
-\</p>
+🐍 Backend Development
 
-\<h3>🗄️ Database\</h3>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,django" alt="Python and Django"/>
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,sqlite](https://skillicons.dev/icons?i=mysql,postgres,sqlite)" alt="Database skills"/>
-\</p>
+🎨 Frontend Development
 
-\<h3>⚙️ Tools & Platforms\</h3>
+<p align="left">   <img src="https://skillicons.dev/icons?i=html,css,js,react" alt="Frontend Technologies"/> </p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma](https://skillicons.dev/icons?i=git,github,vscode,figma)" alt="Development tools"/>
-\</p>
+🗄️ Database
 
----
+<p align="left">   <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" alt="Database Technologies"/> </p>
 
-## 🚀 Featured Projects
+⚙️ Development Tools
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Development Tools"/>
+</p>
 
-### 📸 HubPic Photo Studio
+🚀 Featured Projects
 
-A Django-based photo design platform for browsing personalized photo frames, albums and creative designs.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Tech:** Python, Django, HTML, CSS
+📸 HubPic Photo Studio
 
-[🔗 GitHub](https://github.com/SarithaSivamaniV/PhotoEditingWorkflowProject) · [🌐 Live Demo](https://hubpic-workflow.onrender.com/)
+A Django-based photo design platform for exploring personalized photo frames, albums and creative designs.
 
-\</td> \<td width="50%" valign="top">
+Technologies: Python, Django, HTML, CSS
 
-### 📧 Automated Email Categorization
+GitHub Repository
+
+Live Demo
+
+</td>
+<td width="50%" valign="top">
+
+📧 Automated Email Categorization
 
 A Python application integrated with Gmail API for email categorization and bulk inbox management.
 
-**Tech:** Python, Streamlit, Gmail API
+Technologies: Python, Streamlit, Gmail API
 
-[🔗 GitHub](https://github.com/SarithaSivamaniV/Automated-Email-Categorization-and-Bulk-Deletion-Tool) · [🌐 Live Demo](https://automated-email-categorization-and-bulk-deletion-tool.streamlit.app/)
+GitHub Repository
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+Live Demo
 
-### 🏫 College Management Website
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+🏫 College Management Website
 
 A responsive college website showcasing courses, faculty and college information.
 
-**Tech:** HTML, CSS, Bootstrap
+Technologies: HTML, CSS, Bootstrap
 
-[🔗 GitHub](https://github.com/SarithaSivamaniV/frontend-project) · [🌐 Live Demo](https://frontend-project-lovat-eight.vercel.app/)
+GitHub Repository
 
-\</td>
-\<td width="50%" valign="top">
+Live Demo
 
-### 🩸 GeoBlood
+</td>
+<td width="50%" valign="top">
+
+🩸 GeoBlood
 
 A location-based donor and hospital matching platform designed to connect blood donors with hospitals.
 
-**Tech:** React, Node.js, Express, PostgreSQL
+Technologies: React, Node.js, Express, PostgreSQL
 
-[🔗 GitHub](https://github.com/SarithaSivamaniV/Blood_Donor-main) · [🌐 Live Demo](https://blooddonarrequest.netlify.app/)
+GitHub Repository
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+Live Demo
 
-### 🛍️ Elegance Emporium
+</td>
+</tr>
 
-An e-commerce website with a product showcase and user-friendly shopping interface.
+<tr>
+<td width="50%" valign="top">
 
-**Tech:** HTML, CSS, JavaScript
+🛍️ Elegance Emporium
 
-[🔗 GitHub](https://github.com/SarithaSivamaniV/Ecommerce) · [🌐 Live Demo](https://chuttystylish.neocities.org/)
+An e-commerce website featuring a product showcase and user-friendly shopping interface.
 
-\</td> \<td width="50%" valign="top">
+Technologies: HTML, CSS, JavaScript
 
-### 💡 More Projects
+GitHub Repository
 
-Explore my GitHub repositories for additional development work and experiments.
+Live Demo
 
-[🔗 View All Repositories](https://github.com/SarithaSivamaniV?tab=repositories)
+</td>
+<td width="50%" valign="top">
 
-\</td>
-\</tr>
-\</table>
+💻 More Projects
 
----
+Explore my GitHub repositories to discover more of my development work.
 
-## 💼 Experience
+View All Repositories
 
-### Python & Django Full Stack Development Intern
+</td>
+</tr>
+</table>
 
-**iROHUB Infotech Pvt. Ltd.**
+💼 Experience
 
-*July 2026 – November 2026*
+Python & Django Full Stack Development Intern
 
-- Worked with Python and Django concepts.
-- Practised Django views, templates and URL routing.
-- Explored database integration and CRUD operations.
+iROHUB Infotech Pvt. Ltd.
 
-### Web Development Intern
+July 2026 – November 2026
 
-**TECHVOLT Software Pvt. Ltd.**
+Worked with Python and Django development.
 
-*July 2024 – August 2024*
+Practised Django views, templates and URL routing.
 
-- Worked on Rental House and E-commerce applications.
-- Practised HTML, CSS, JavaScript and SQL.
-- Gained experience in frontend development.
+Explored database integration and CRUD operations.
 
----
+Web Development Intern
 
-## 🏆 Certifications
+TECHVOLT Software Pvt. Ltd.
 
-- Cloud Computing – NPTEL Elite, IIT Kharagpur
-- Scrum Fundamentals Certified (SFC) – SCRUMstudy
-- Web Development Training – Techvolt Software
-- Augmented Reality App Development – CRYPTERA 2024
-- Intellina 2024 – Coimbatore Institute of Technology
-- Hackfest '24 – Climate Change – KPR Institute of Engineering and Technology
+July 2024 – August 2024
 
----
+Worked on Rental House and E-commerce applications.
 
-## 📊 GitHub Statistics
+Practised HTML, CSS, JavaScript and SQL.
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=SarithaSivamaniV&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=SarithaSivamaniV\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SarithaSivamaniV&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SarithaSivamaniV\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/>
-\</p>
+Gained experience in frontend development.
 
----
+🏆 Certifications
 
-## 🤝 Connect With Me
+Cloud Computing – NPTEL Elite, IIT Kharagpur
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/saritha-sivamani-a24890286/](https://www.linkedin.com/in/saritha-sivamani-a24890286/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/>   \</a>   \<a href="[https://portfolio-w71p.onrender.com/](https://portfolio-w71p.onrender.com/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=google-chrome](https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge\&logo=google-chrome)"/>   \</a>   \<a href="mailto\:saritha120305\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail)"/>   \</a> \</p>
+Scrum Fundamentals Certified (SFC) – SCRUMstudy
 
-\<p align="center">   \<b>✨ Code • Build • Innovate • Grow 🚀\</b> \</p>
+Web Development Training – Techvolt Software
+
+Augmented Reality App Development – CRYPTERA 2024
+
+Intellina 2024 – Coimbatore Institute of Technology
+
+Hackfest '24 – Climate Change – KPR Institute of Engineering and Technology
+
+📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SarithaSivamaniV&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarithaSivamaniV&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
+</p>
+
+🤝 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/saritha-sivamani-a24890286/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://portfolio-w71p.onrender.com/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="mailto:saritha120305@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+<p align="center">
+  <b>✨ Code • Build • Innovate • Grow 🚀</b>
+</p>

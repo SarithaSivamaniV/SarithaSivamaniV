@@ -1,171 +1,83 @@
-
-<!-- ================= PROFILE BANNER ================= -->
+ <!-- INTRO BANNER -->
 <p align="center">
-  <img src="./python-fullstack-banner.png"
-       width="100%"
-       alt="Saritha Sivamani | Python Full Stack Developer"/>
+  <img width="1536" height="732" alt="ChatGPT Image Dec 23, 2025, 07_06_55 PM" src="https://github.com/user-attachments/assets/5a25f39a-13de-4255-8fe9-dd59f95509bb" />
 </p>
 
-<h1 align="center">Hi 👋, I'm Saritha Sivamani</h1>
 
-<h3 align="center">
-  Python Full Stack Developer | Python Developer | Django Developer
-</h3>
+<!-- ABOUT ME -->
+<h1>About Me</h1>
 
-<p align="center">
-  <a href="https://portfolio-w71p.onrender.com/">
-    🌐 Visit My Portfolio
-  </a>
-  &nbsp; | &nbsp;
-  <a href="https://www.linkedin.com/in/saritha-sivamani-a24890286/">
-    LinkedIn
-  </a>
-</p>
-
----
-
-## 👩‍💻 About Me
-
-I'm a passionate developer interested in building modern, responsive and user-friendly web applications.
-
-- 🐍 Interested in **Python Development and Django Backend Development**.
-- 🌐 Skilled in frontend technologies including HTML, CSS, JavaScript and React.
-- 🗄️ Familiar with MySQL, PostgreSQL and SQLite.
-- 💻 Experienced in developing web applications and Python-based projects.
-- 🤖 Exploring AI-assisted development tools and modern technologies.
-- 🚀 Continuously improving my full-stack development skills.
-
----
-
-## 🛠️ Technical Skills
-
-### Backend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=python,django" />
+   I am a motivated learner with a strong interest in <b>UI/UX Design</b>, <b>Web Development</b>, and <b>Data Analytics</b>.
+I enjoy transforming ideas into clean, intuitive, and user-friendly digital experiences using tools like
+<b>Figma</b> and modern web technologies such as <b>HTML, CSS, JavaScript, ReactJS</b>, and <b>MySQL</b>.
 </p>
 
-### Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap" />
+   I have hands-on experience with vibe-coding and AI tools including <b>V0 by Vercel</b>, <b>Lovable</b>,
+<b>Bolt</b>, <b>Windsurf</b>, and <b>Google AI Studio</b>, along with data tools such as
+<b>Excel</b>, <b>Power BI</b>, and <b>Tableau</b>.
 </p>
 
-### Database
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" />
+   I am continuously learning and preparing myself for industry-ready challenges 🚀
 </p>
 
-### Development Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
+<!-- TECH STACK -->
+<h1 align="center">Tech Stack</h1>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,figma,mysql,java" style="border-radius: 20px;"/>
+</p> 
+
+
+<!-- VIBE CODING -->
+<h1 align="center">Vibe Coding Tools <h5>I know!</h5></h1>
+<p align="center">
+  <img src="https://img.shields.io/badge/V0%20by%20Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" style="border-radius: 20px;"/>
+  <img src="https://img.shields.io/badge/Lovable-A855F7?style=for-the-badge&logo=heart&logoColor=white" style="border-radius: 20px;"/>
+  <img src="https://img.shields.io/badge/Bolt-FF6B00?style=for-the-badge&logo=lightning&logoColor=white" style="border-radius: 20px;"/>
+  <img src="https://img.shields.io/badge/Windsurf-0EA5E9?style=for-the-badge&logo=wave&logoColor=white" style="border-radius: 20px;"/>
+  <img src="https://img.shields.io/badge/Google%20AI%20Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" style="border-radius: 20px;"/>
 </p>
 
----
 
-## 🚀 Featured Projects
-
-### 1. HubPic Photo Studio – Custom Photo Design Platform
-
-A Django web application for exploring personalized photo frames, albums, invitations and creative photo designs. Customers can browse services, explore designs and submit enquiries.
-
-**Technologies:** Python, Django, HTML, CSS
-
-- [GitHub Repository](https://github.com/SarithaSivamaniV/PhotoEditingWorkflowProject)
-- [Live Project](https://hubpic-workflow.onrender.com/)
-
-### 2. Automated Email Categorization and Bulk Deletion Tool
-
-A Python application integrated with Gmail API to organize emails into categories and simplify inbox management through bulk deletion.
-
-**Technologies:** Python, Streamlit, Gmail API
-
-- [GitHub Repository](https://github.com/SarithaSivamaniV/Automated-Email-Categorization-and-Bulk-Deletion-Tool)
-- [Live Project](https://automated-email-categorization-and-bulk-deletion-tool.streamlit.app/)
-
-### 3. College Management System
-
-A responsive college website designed to present student information, courses, faculty details and other college information.
-
-**Technologies:** HTML, CSS, Bootstrap
-
-- [GitHub Repository](https://github.com/SarithaSivamaniV/frontend-project)
-- [Live Project](https://frontend-project-lovat-eight.vercel.app/)
-
-### 4. GeoBlood – Real-Time Donor Hospital Matching
-
-A location-based blood donor platform designed to connect donors, hospitals and blood banks.
-
-**Technologies:** React, Node.js, Express, PostgreSQL
-
-- [GitHub Repository](https://github.com/SarithaSivamaniV/Blood_Donor-main)
-- [Live Project](https://blooddonarrequest.netlify.app/)
-
-### 5. Elegance Emporium
-
-An e-commerce website featuring a product showcase and a user-friendly shopping interface.
-
-**Technologies:** HTML, CSS, JavaScript
-
-- [GitHub Repository](https://github.com/SarithaSivamaniV/Ecommerce)
-- [Live Project](https://chuttystylish.neocities.org/)
-
----
-
-## 💼 Experience
-
-### Python + Django Full Stack Development Intern
-**iROHUB Infotech Pvt. Ltd.**
-
-*July 2026 – November 2026*
-
-- Learning and applying Python and Django concepts for full-stack development.
-- Working with Django URL routing, views, templates and database integration.
-- Practising CRUD operations and REST API concepts.
-
-### Web Development Intern
-**TECHVOLT Software Pvt. Ltd.**
-
-*July 2024 – August 2024*
-
-- Worked on Rental House and E-commerce web applications.
-- Gained experience with HTML, CSS, JavaScript and SQL.
-- Practised frontend development and database operations.
-
----
-
-## 🏆 Certifications
-
-- **Cloud Computing – NPTEL Elite** | IIT Kharagpur
-- **Scrum Fundamentals Certified (SFC)** | SCRUMstudy
-- **Web Development Training** | Techvolt Software
-- **Augmented Reality App Development** | CRYPTERA 2024
-- **Intellina 2024** | Coimbatore Institute of Technology
-- **Hackfest '24 – Climate Change** | KPR Institute of Engineering and Technology
-
----
-
-## 📊 GitHub Statistics
+<h1 align="center">Project</h1>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SarithaSivamaniV&show_icons=true&theme=radical" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarithaSivamaniV&layout=compact&theme=radical" height="160"/>
-</p>
-
----
-
-## 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/saritha-sivamani-a24890286/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  <a href="https://your-book-project-link" target="_blank">
+    <img src="https://img.shields.io/badge/Online%20Book%20Store-FF4D8D?style=for-the-badge" style="border-radius: 20px;"/>
   </a>
-  <a href="https://portfolio-w71p.onrender.com/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=google-chrome"/>
+  <a href="https://your-ai-assistant-link" target="_blank">
+    <img src="https://img.shields.io/badge/AI%20Assistant-6A5ACD?style=for-the-badge" style="border-radius: 20px;" />
   </a>
-  <a href="mailto:saritha120305@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail"/>
+  <a href="https://mysportfolio.neocities.org/Portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio%20Website-0EA5E9?style=for-the-badge" style="border-radius: 20px;" />
+  </a>
+  <a href="https://your-todo-link" target="_blank">
+    <img src="https://img.shields.io/badge/To--Do%20App-22C55E?style=for-the-badge" style="border-radius: 20px;" />
+  </a>
+  <a href="https://your-dashboard-link" target="_blank">
+    <img src="https://img.shields.io/badge/Data%20Dashboard-F59E0B?style=for-the-badge" style="border-radius: 20px;" />
+  </a>
+  <a href="https://your-figma-project-link" target="_blank">
+    <img src="https://img.shields.io/badge/Figma%20UI%20Design-EC4899?style=for-the-badge" style="border-radius: 20px;" />
   </a>
 </p>
 
+
+<!-- GITHUB STATS -->
+<h1 align="center">My GitHub Stats</h1>
 <p align="center">
-  <b>Code • Build • Innovate 🚀</b>
+<!--  <img src="https://github-readme-stats.vercel.app/api?username=SarithaSivamaniV&show_icons=true&theme=radical" height="165"/> -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarithaSivamaniV&layout=compact&theme=radical" height="165"/>
+</p>
+
+>
+
+<!-- CONNECT -->
+<h1 align="center">Connect With Me</h1>
+<p align="center">
+🔗 <a href="https://www.linkedin.com/in/saritha-sivamani-a24890286/">LinkedIn</a> &nbsp;|&nbsp;
+🌐 <a href="https://mysportfolio.neocities.org/Portfolio/">Portfolio</a> &nbsp;|&nbsp;
+📧 saritha120305@gmail.com
 </p>
